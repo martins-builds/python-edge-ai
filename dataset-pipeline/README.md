@@ -86,3 +86,5 @@ python build_dataset.py --raw raw_fake --out dataset_fake --sensor "none (synthe
 - Choose the frequency bands from the spectra of real recordings
 - Read the sample rate from each session's metadata and resample if sessions differ
 - Add a quick plot of the features per class to the generated `DATASET.md`
+
+
